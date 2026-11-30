@@ -1394,3 +1394,15 @@ body { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 
 /* Standalone links: at least 24px tall to tap */
 .repo-links a, .repo-more a, .edu-links a { display: inline-block; min-height: 24px; line-height: 24px; }
+
+/* Single-column project cards: keep text clear of the big outlined number */
+@media (max-width: 899px) {
+  .project-info .project-kicker,
+  .project-info .project-title,
+  .project-info .project-biz { padding-right: calc(clamp(3.5rem, 9vw, 6rem) * 1.3); }
+}
+
+/* One column: each card fits its own content (equal heights only matter side by side) */
+@media (max-width: 699px) {
+  .highlights-grid, .mini-grid { grid-auto-rows: auto; }
+}
