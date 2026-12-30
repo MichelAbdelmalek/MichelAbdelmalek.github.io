@@ -765,7 +765,7 @@
 
     /* ---------- Cards on water: waterline shadow for every card, floating for the key ones ---------- */
     (function () {
-      var allCards = document.querySelectorAll(".impact-card, .flip-card, .project-row, .outside-card, .timeline-content, .about-facts, .arch-card, .language-badge, .education-card, .mini-card, .contact-link");
+      var allCards = document.querySelectorAll(".impact-card, .flip-card, .project-row, .outside-card, .timeline-content, .about-facts, .language-badge, .education-card, .mini-card, .contact-link");
       allCards.forEach(function (el) {
         el.classList.add("has-shadow");
         var sh = document.createElement("span");
